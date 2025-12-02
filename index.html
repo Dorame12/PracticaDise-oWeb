@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IronLink - Tu gimnasio de confianza con calculadoras de IMC y macronutrientes">
+    <title>IronLink - Fitness y Nutrición</title>
+    <link rel="stylesheet" href="CSSProyecto.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navegacion">
+        <ul id="navMenu">
+            <li><a href="#inicio">IronLink</a></li>
+            <li><a href="#calculadoras">Calculadoras</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuBtn">☰</button>
+    </nav>
+    
+    <div class="contenedor-principal">
+        <!-- Barra Lateral -->
+        <aside class="barra-lateral">
+            <section class="seccion-logo">
+                <img src="logochico.png" alt="IronLink Logo">
+                <h2>IronLink</h2>
+                <p>Tu gimnasio de confianza</p>
+            </section>
+
+            <article class="publicacion-lateral">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400" alt="Entrenamiento de fuerza">
+                <h3><a href="https://www.cambiatufisico.com/rutinas-de-fuerza/" target="_blank">Rutinas de fuerza</a></h3>
+                <time class="fecha">Octubre 15, 2025 <img src="lateral.png" alt="Autor" class="foto-perfil"></time>
+            </article>
+
+            <article class="publicacion-lateral">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400" alt="Cardio efectivo">
+                <h3><a href="https://www.elconfidencial.com/alma-corazon-vida/2018-03-07/ejercicios-cardio-queman-mas-calorias-correr_1531337/" target="_blank">Cardio Efectivo</a></h3>
+                <time class="fecha">Octubre 10, 2025 <img src="lateral.png" alt="Autor" class="foto-perfil"></time>
+            </article>
+
+            <article class="publicacion-lateral">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400" alt="Nutrición deportiva">
+                <h3><a href="http://esi.academy/wp-content/uploads/La-gu%C3%ADa-completa-de-la-nutrici%C3%B3n-del-deportista.pdf" target="_blank">Guía de Nutrición</a></h3>
+                <time class="fecha">Octubre 5, 2025 <img src="lateral.png" alt="Autor" class="foto-perfil"></time>
+            </article>
+
+            <article class="publicacion-lateral">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=400" alt="Entrenamiento funcional">
+                <h3><a href="https://es.velitessport.com/infografia-10-entrenamientos-funcionales-para-comba/" target="_blank">Entrenamiento Funcional</a></h3>
+                <time class="fecha">Septiembre 28, 2025 <img src="lateral.png" alt="Autor" class="foto-perfil"></time>
+            </article>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="contenido-principal" id="inicio">
+            <!-- Artículo Principal -->
+            <article class="articulo-principal">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200" alt="Bienvenidos a IronLink">
+                <div class="contenido-articulo">
+                    <header class="encabezado-articulo">
+                        <h1>Bienvenidos a la página oficial</h1>
+                        <div class="info-articulo">
+                            <time datetime="2025-11-08">Noviembre 8, 2025</time>
+                            <img src="lateral.png" alt="Autor" class="foto-perfil">
+                        </div>
+                    </header>
+                    <p class="subtitulo-articulo">Tu destino para alcanzar tus metas fitness y transformar tu estilo de vida</p>
+                    <p class="texto-articulo">
+                        En IronLink creemos que cada persona tiene el poder de transformar su cuerpo y su mente.
+                        Nuestro objetivo es acompañarte en ese proceso, brindándote las herramientas necesarias para alcanzar
+                        un estilo de vida más saludable, activo y equilibrado. Aquí encontrarás mucho más que un espacio para entrenar:
+                        Recomendaciones deportivas para mejorar tu rendimiento físico y evitar lesiones. Rutinas personalizadas 
+                        que se adaptan a tu nivel, tus objetivos y tu disponibilidad.
+                    </p>
+                    <footer class="pie-articulo">
+                        <button class="boton-continuar">Continuar Leyendo</button>
+                        <div class="estadisticas-articulo">
+                            <span class="likes" data-likes="324">♥ 324</span>
+                            <span>💬 45</span>
+                        </div>
+                    </footer>
+                </div>
+            </article>
+
+            <!-- Sección de Calculadoras -->
+            <section id="calculadoras" class="seccion-calculadoras">
+                <header class="encabezado-seccion">
+                    <h2>Herramientas de Fitness</h2>
+                    <p>Calcula tu IMC y tus macronutrientes ideales</p>
+                </header>
+
+                <!-- Calculadora de IMC -->
+                <article class="calculadora imc-calculadora">
+                    <header>
+                        <h3>Calculadora de IMC</h3>
+                        <p>Descubre tu índice de masa corporal</p>
+                    </header>
+                    
+                    <form id="formIMC" class="formulario-calculadora">
+                        <div class="grupo-input">
+                            <label for="peso">Peso (kg)</label>
+                            <input type="number" id="peso" placeholder="Ej: 70" min="20" max="300" step="0.1" required>
+                            <span class="mensaje-error" id="errorPeso"></span>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="altura">Altura (cm)</label>
+                            <input type="number" id="altura" placeholder="Ej: 170" min="100" max="250" required>
+                            <span class="mensaje-error" id="errorAltura"></span>
+                        </div>
+
+                        <button type="submit" class="boton-calcular">Calcular IMC</button>
+                        <button type="button" class="boton-limpiar" onclick="limpiarIMC()">Limpiar</button>
+                    </form>
+
+                    <div id="resultadoIMC" class="resultado-calculadora"></div>
+                </article>
+
+                <!-- Calculadora de Macronutrientes -->
+                <article class="calculadora macro-calculadora">
+                    <header>
+                        <h3>Calculadora de Macronutrientes</h3>
+                        <p>Calcula tus necesidades diarias de proteínas, carbohidratos y grasas</p>
+                    </header>
+                    
+                    <form id="formMacros" class="formulario-calculadora">
+                        <div class="grupo-input">
+                            <label for="pesoM">Peso (kg)</label>
+                            <input type="number" id="pesoM" placeholder="Ej: 70" min="20" max="300" step="0.1" required>
+                            <span class="mensaje-error" id="errorPesoM"></span>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="alturaM">Altura (cm)</label>
+                            <input type="number" id="alturaM" placeholder="Ej: 170" min="100" max="250" required>
+                            <span class="mensaje-error" id="errorAlturaM"></span>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="edad">Edad (años)</label>
+                            <input type="number" id="edad" placeholder="Ej: 25" min="15" max="100" required>
+                            <span class="mensaje-error" id="errorEdad"></span>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="sexo">Sexo</label>
+                            <select id="sexo" required>
+                                <option value="">Selecciona...</option>
+                                <option value="hombre">Hombre</option>
+                                <option value="mujer">Mujer</option>
+                            </select>
+                            <span class="mensaje-error" id="errorSexo"></span>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="actividad">Nivel de Actividad</label>
+                            <select id="actividad" required>
+                                <option value="">Selecciona...</option>
+                                <option value="1.2">Sedentario</option>
+                                <option value="1.375">Ligero (1-3 días/semana)</option>
+                                <option value="1.55">Moderado (3-5 días/semana)</option>
+                                <option value="1.725">Activo (6-7 días/semana)</option>
+                                <option value="1.9">Muy Activo</option>
+                            </select>
+                            <span class="mensaje-error" id="errorActividad"></span>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="objetivo">Objetivo</label>
+                            <select id="objetivo" required>
+                                <option value="">Selecciona...</option>
+                                <option value="-500">Perder Peso</option>
+                                <option value="0">Mantener Peso</option>
+                                <option value="300">Ganar Masa Muscular</option>
+                            </select>
+                            <span class="mensaje-error" id="errorObjetivo"></span>
+                        </div>
+
+                        <button type="submit" class="boton-calcular">Calcular Macros</button>
+                        <button type="button" class="boton-limpiar" onclick="limpiarMacros()">Limpiar</button>
+                    </form>
+
+                    <div id="resultadoMacros" class="resultado-calculadora"></div>
+                </article>
+            </section>
+
+            <!-- Artículo de Programas -->
+            <article class="articulo-principal">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=1200" alt="Programas de entrenamiento">
+                <div class="contenido-articulo">
+                    <header class="encabezado-articulo">
+                        <h1>Programas de Entrenamiento Personalizados</h1>
+                        <div class="info-articulo">
+                            <time datetime="2025-10-30">Octubre 30, 2025</time>
+                            <img src="lateral.png" alt="Autor" class="foto-perfil">
+                        </div>
+                    </header>
+                    <p class="subtitulo-articulo">Descubre nuestros planes adaptados a tus necesidades y objetivos específicos</p>
+                    <p class="texto-articulo">
+                        Ofrecemos programas diseñados específicamente para cada persona, ya sea que busques
+                        perder peso, ganar masa muscular, mejorar tu resistencia o simplemente mantener un
+                        estilo de vida saludable. Nuestros entrenadores trabajarán contigo para crear el plan
+                        perfecto que se ajuste a tu rutina y metas personales.
+                    </p>
+                    <footer class="pie-articulo">
+                        <button class="boton-continuar">Continuar Leyendo</button>
+                        <div class="estadisticas-articulo">
+                            <span class="likes" data-likes="256">♥ 256</span>
+                            <span>💬 32</span>
+                        </div>
+                    </footer>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer class="pie-pagina">
+        <div class="iconos-sociales">
+            <a href="https://www.facebook.com/" target="_blank"><img src="f.png" alt="Facebook"></a>
+            <a href="https://www.instagram.com/" target="_blank"><img src="I.png" alt="Instagram"></a>
+            <a href="https://x.com/?lang=es" target="_blank"><img src="X.png" alt="X"></a>
+            <a href="https://mail.google.com/" target="_blank"><img src="G.png" alt="Gmail"></a>
+        </div>
+        <p class="texto-pie">© 2025 IronLink. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- JavaScript Integrado -->
+    <script>
+        // ===== MENÚ MÓVIL =====
+        document.getElementById('menuBtn').onclick = function() {
+            document.getElementById('navMenu').classList.toggle('active');
+        };
+
+        // ===== SISTEMA DE LIKES =====
+        document.querySelectorAll('.likes').forEach(btn => {
+            btn.onclick = function() {
+                let likes = parseInt(this.dataset.likes);
+                if (!this.classList.contains('liked')) {
+                    likes++;
+                    this.classList.add('liked');
+                    this.style.color = '#f56a6a';
+                } else {
+                    likes--;
+                    this.classList.remove('liked');
+                    this.style.color = '';
+                }
+                this.dataset.likes = likes;
+                this.textContent = '♥ ' + likes;
+            };
+        });
+
+        // ===== CALCULADORA IMC =====
+        document.getElementById('formIMC').onsubmit = function(e) {
+            e.preventDefault();
+            
+            const peso = document.getElementById('peso');
+            const altura = document.getElementById('altura');
+            let valido = true;
+
+            // Validar peso
+            if (!peso.value || peso.value < 20 || peso.value > 300) {
+                document.getElementById('errorPeso').textContent = 'Peso debe estar entre 20 y 300 kg';
+                peso.classList.add('error');
+                valido = false;
+            } else {
+                document.getElementById('errorPeso').textContent = '';
+                peso.classList.remove('error');
+            }
+
+            // Validar altura
+            if (!altura.value || altura.value < 100 || altura.value > 250) {
+                document.getElementById('errorAltura').textContent = 'Altura debe estar entre 100 y 250 cm';
+                altura.classList.add('error');
+                valido = false;
+            } else {
+                document.getElementById('errorAltura').textContent = '';
+                altura.classList.remove('error');
+            }
+
+            if (valido) {
+                const imc = (peso.value / Math.pow(altura.value / 100, 2)).toFixed(1);
+                let clase = '', texto = '', info = '';
+
+                if (imc < 18.5) {
+                    clase = 'bajo-peso';
+                    texto = 'Bajo Peso';
+                    info = 'Tu IMC indica que estás por debajo del peso saludable.';
+                } else if (imc < 25) {
+                    clase = 'peso-normal';
+                    texto = 'Peso Normal';
+                    info = '¡Excelente! Tu peso está dentro del rango saludable.';
+                } else if (imc < 30) {
+                    clase = 'sobrepeso';
+                    texto = 'Sobrepeso';
+                    info = 'Tu IMC indica que tienes sobrepeso.';
+                } else {
+                    clase = 'obesidad';
+                    texto = 'Obesidad';
+                    info = 'Tu IMC indica obesidad. Consulta con un profesional.';
+                }
+
+                document.getElementById('resultadoIMC').innerHTML = `
+                    <div class="resultado-imc">
+                        <h4>Tu Resultado</h4>
+                        <div class="valor-imc ${clase}">${imc}</div>
+                        <div class="clasificacion-imc ${clase}">${texto}</div>
+                        <p>${info}</p>
+                    </div>
+                `;
+            }
+        };
+
+        function limpiarIMC() {
+            document.getElementById('formIMC').reset();
+            document.getElementById('resultadoIMC').innerHTML = '';
+            document.getElementById('errorPeso').textContent = '';
+            document.getElementById('errorAltura').textContent = '';
+            document.getElementById('peso').classList.remove('error');
+            document.getElementById('altura').classList.remove('error');
+        }
+
+        // ===== CALCULADORA MACROS =====
+        document.getElementById('formMacros').onsubmit = function(e) {
+            e.preventDefault();
+            
+            const peso = document.getElementById('pesoM');
+            const altura = document.getElementById('alturaM');
+            const edad = document.getElementById('edad');
+            const sexo = document.getElementById('sexo');
+            const actividad = document.getElementById('actividad');
+            const objetivo = document.getElementById('objetivo');
+            let valido = true;
+
+            // Validaciones
+            if (!peso.value || peso.value < 20 || peso.value > 300) {
+                document.getElementById('errorPesoM').textContent = 'Peso debe estar entre 20 y 300 kg';
+                peso.classList.add('error');
+                valido = false;
+            } else {
+                document.getElementById('errorPesoM').textContent = '';
+                peso.classList.remove('error');
+            }
+
+            if (!altura.value || altura.value < 100 || altura.value > 250) {
+                document.getElementById('errorAlturaM').textContent = 'Altura debe estar entre 100 y 250 cm';
+                altura.classList.add('error');
+                valido = false;
+            } else {
+                document.getElementById('errorAlturaM').textContent = '';
+                altura.classList.remove('error');
+            }
+
+            if (!edad.value || edad.value < 15 || edad.value > 100) {
+                document.getElementById('errorEdad').textContent = 'Edad debe estar entre 15 y 100 años';
+                edad.classList.add('error');
+                valido = false;
+            } else {
+                document.getElementById('errorEdad').textContent = '';
+                edad.classList.remove('error');
+            }
+
+            if (!sexo.value) {
+                document.getElementById('errorSexo').textContent = 'Selecciona una opción';
+                valido = false;
+            } else {
+                document.getElementById('errorSexo').textContent = '';
+            }
+
+            if (!actividad.value) {
+                document.getElementById('errorActividad').textContent = 'Selecciona una opción';
+                valido = false;
+            } else {
+                document.getElementById('errorActividad').textContent = '';
+            }
+
+            if (!objetivo.value) {
+                document.getElementById('errorObjetivo').textContent = 'Selecciona una opción';
+                valido = false;
+            } else {
+                document.getElementById('errorObjetivo').textContent = '';
+            }
+
+            if (valido) {
+                // Calcular TMB (Fórmula Mifflin-St Jeor)
+                let tmb;
+                if (sexo.value === 'hombre') {
+                    tmb = (10 * peso.value) + (6.25 * altura.value) - (5 * edad.value) + 5;
+                } else {
+                    tmb = (10 * peso.value) + (6.25 * altura.value) - (5 * edad.value) - 161;
+                }
+
+                // Calcular calorías según actividad y objetivo
+                const calorias = Math.round(tmb * parseFloat(actividad.value) + parseFloat(objetivo.value));
+                const proteinas = Math.round(peso.value * 2);
+                const grasas = Math.round((calorias * 0.25) / 9);
+                const carbohidratos = Math.round((calorias - (proteinas * 4) - (grasas * 9)) / 4);
+
+                document.getElementById('resultadoMacros').innerHTML = `
+                    <div class="resultado-macros">
+                        <h4>Tus Macronutrientes Diarios</h4>
+                        <div class="tabla-macros">
+                            <div class="macro-item calorias">
+                                <div class="macro-nombre">Calorías</div>
+                                <div class="macro-valor">${calorias}</div>
+                                <div class="macro-unidad">kcal/día</div>
+                            </div>
+                            <div class="macro-item proteinas">
+                                <div class="macro-nombre">Proteínas</div>
+                                <div class="macro-valor">${proteinas}</div>
+                                <div class="macro-unidad">gramos/día</div>
+                            </div>
+                            <div class="macro-item carbohidratos">
+                                <div class="macro-nombre">Carbohidratos</div>
+                                <div class="macro-valor">${carbohidratos}</div>
+                                <div class="macro-unidad">gramos/día</div>
+                            </div>
+                            <div class="macro-item grasas">
+                                <div class="macro-nombre">Grasas</div>
+                                <div class="macro-valor">${grasas}</div>
+                                <div class="macro-unidad">gramos/día</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        };
+
+        function limpiarMacros() {
+            document.getElementById('formMacros').reset();
+            document.getElementById('resultadoMacros').innerHTML = '';
+            const errores = ['errorPesoM', 'errorAlturaM', 'errorEdad', 'errorSexo', 'errorActividad', 'errorObjetivo'];
+            errores.forEach(id => document.getElementById(id).textContent = '');
+            document.querySelectorAll('#formMacros input, #formMacros select').forEach(el => el.classList.remove('error'));
+        }
+    </script>
+</body>
+</html>
