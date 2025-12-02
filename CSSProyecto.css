@@ -1,0 +1,802 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navegación */
+.navegacion {
+    background-color: #2e3141;
+    padding: 15px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navegacion ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navegacion ul li a:hover {
+    color: #6c7a89;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+    display: flex;
+    max-width: 1400px;
+    margin: 30px auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* Barra lateral */
+.barra-lateral {
+    width: 300px;
+    background-color: #2e3141;
+    padding: 30px;
+    height: fit-content;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.seccion-logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.seccion-logo img {
+    border-radius: 5%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+.seccion-logo img:hover {
+    transform: scale(1.05);
+}
+
+.seccion-logo h2 {
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.seccion-logo p {
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.publicacion-lateral {
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #3d4354;
+    overflow: hidden;
+}
+
+.publicacion-lateral:last-child {
+    border-bottom: none;
+}
+
+.publicacion-lateral img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: transform 0.5s ease, filter 0.5s ease;
+    border-radius: 8px;
+}
+
+.publicacion-lateral:hover img {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+.publicacion-lateral h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.publicacion-lateral h3 a {
+    color: #fff;
+}
+
+.publicacion-lateral:hover h3 a {
+    color: #6c7a89;
+}
+
+.fecha {
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.publicacion-lateral .foto-perfil {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.publicacion-lateral:hover .foto-perfil {
+    transform: rotate(360deg);
+}
+
+/* Contenido principal */
+.contenido-principal {
+    flex: 1;
+}
+
+.articulo-principal {
+    background-color: #2e3141;
+    margin-bottom: 30px;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.articulo-principal:hover {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transform: translateY(-5px);
+}
+
+.articulo-principal > img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 0.7s ease, opacity 0.5s ease;
+}
+
+.articulo-principal:hover > img {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.contenido-articulo {
+    padding: 40px;
+}
+
+.encabezado-articulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.encabezado-articulo h1 {
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s ease;
+    color: #fff;
+}
+
+.articulo-principal:hover .encabezado-articulo h1 {
+    color: #6c7a89;
+}
+
+.info-articulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+}
+
+.info-articulo .foto-perfil {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.articulo-principal:hover .info-articulo .foto-perfil {
+    transform: scale(1.2);
+}
+
+.subtitulo-articulo {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    transition: color 0.3s ease;
+}
+
+.articulo-principal:hover .subtitulo-articulo {
+    color: #ddd;
+}
+
+.texto-articulo {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #aaa;
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+}
+
+.articulo-principal:hover .texto-articulo {
+    color: #ccc;
+}
+
+.pie-articulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid #3d4354;
+}
+
+.boton-continuar {
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #4a5568 0%, #3d4354 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.boton-continuar:hover {
+    background: linear-gradient(135deg, #5a6578 0%, #4d5364 100%);
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:active {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover {
+    cursor: pointer;
+    color: #6c7a89;
+}
+
+.estadisticas-articulo {
+    display: flex;
+    gap: 15px;
+    font-size: 12px;
+    color: #999;
+}
+
+.estadisticas-articulo span {
+    transition: color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.estadisticas-articulo span:hover {
+    color: #6c7a89;
+    transform: scale(1.2);
+}
+
+/* Sección de Calculadoras */
+.seccion-calculadoras {
+    background-color: #2e3141;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.encabezado-seccion {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.encabezado-seccion h2 {
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.encabezado-seccion p {
+    font-size: 16px;
+    color: #bbb;
+}
+
+.calculadora {
+    background: linear-gradient(135deg, #3d4354 0%, #4a5568 100%);
+    padding: 40px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    border-left: 5px solid #6c7a89;
+}
+
+.calculadora:last-child {
+    margin-bottom: 0;
+}
+
+.calculadora header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.calculadora h3 {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.calculadora header p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.formulario-calculadora {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.grupo-input input,
+.grupo-input select {
+    padding: 12px 15px;
+    border: 2px solid #4a5568;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: #2e3141;
+    color: #fff;
+}
+
+.grupo-input input:focus,
+.grupo-input select:focus {
+    outline: none;
+    border-color: #6c7a89;
+    box-shadow: 0 0 0 3px rgba(108, 122, 137, 0.2);
+}
+
+.grupo-input input.error,
+.grupo-input select.error {
+    border-color: #e74c3c;
+}
+
+.mensaje-error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 18px;
+    display: block;
+}
+
+.boton-calcular,
+.boton-limpiar {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    grid-column: 1 / -1;
+}
+
+.boton-calcular {
+    background: linear-gradient(135deg, #4a5568 0%, #5a6578 100%);
+    color: #fff;
+}
+
+.boton-calcular:hover {
+    background: linear-gradient(135deg, #5a6578 0%, #6c7a89 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.boton-limpiar {
+    background: linear-gradient(135deg, #3d4354 0%, #4a5568 100%);
+    color: #fff;
+}
+
+.boton-limpiar:hover {
+    background: linear-gradient(135deg, #4a5568 0%, #5a6578 100%);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.resultado-calculadora {
+    background-color: #2e3141;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: aparecer 0.5s ease;
+    border: 2px solid #3d4354;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.resultado-calculadora h4 {
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.resultado-imc,
+.resultado-macros {
+    text-align: center;
+}
+
+.resultado-imc p,
+.resultado-macros p {
+    color: #bbb;
+}
+
+.valor-imc {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.clasificacion-imc {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.interpretacion-imc,
+.recomendacion-imc {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.tabla-macros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.macro-item {
+    background: linear-gradient(135deg, #4a5568 0%, #5a6578 100%);
+    padding: 20px;
+    border-radius: 8px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.macro-item.calorias {
+    background: linear-gradient(135deg, #5a6578 0%, #6c7a89 100%);
+}
+
+.macro-item.proteinas {
+    background: linear-gradient(135deg, #4a5568 0%, #5a6578 100%);
+}
+
+.macro-item.carbohidratos {
+    background: linear-gradient(135deg, #3d4354 0%, #4a5568 100%);
+}
+
+.macro-item.grasas {
+    background: linear-gradient(135deg, #2e3141 0%, #3d4354 100%);
+}
+
+.macro-nombre {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    opacity: 0.9;
+}
+
+.macro-valor {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.macro-unidad {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.info-adicional {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #3d4354;
+    border-left: 4px solid #086cd7;
+    border-radius: 5px;
+}
+
+.info-adicional h5 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.info-adicional p {
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+/* Clasificaciones IMC con colores */
+.bajo-peso {
+    color: #3498db;
+}
+
+.peso-normal {
+    color: #27ae60;
+}
+
+.sobrepeso {
+    color: #f39c12;
+}
+
+.obesidad {
+    color: #e74c3c;
+}
+
+/* Pie de página */
+.pie-pagina {
+    background-color: #2e3141;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.iconos-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.iconos-sociales a {
+    color: #999;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.iconos-sociales a:hover {
+    color: #fff;
+    transform: translateY(-5px);
+}
+
+.iconos-sociales img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+    width: 32px;
+    height: 32px;
+}
+
+.iconos-sociales a:hover img {
+    transform: rotate(360deg) scale(1.2);
+    filter: brightness(1.3);
+}
+
+.texto-pie {
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.texto-pie a {
+    color: #6c7a89;
+    text-decoration: none;
+}
+
+/* Responsive Design */
+
+/* Tablet - 768px */
+@media (max-width: 968px) {
+    .contenedor-principal {
+        flex-direction: column;
+    }
+
+    .barra-lateral {
+        width: 100%;
+    }
+
+    .articulo-principal > img {
+        height: 300px;
+    }
+
+    .encabezado-articulo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .formulario-calculadora {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile - 600px */
+@media (max-width: 600px) {
+    .navegacion ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background-color: #828596;
+        padding: 20px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .navegacion ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .contenedor-principal {
+        padding: 0 15px;
+        margin: 15px auto;
+    }
+
+    .barra-lateral {
+        padding: 20px;
+    }
+
+    .articulo-principal > img {
+        height: 200px;
+    }
+
+    .contenido-articulo {
+        padding: 20px;
+    }
+
+    .encabezado-articulo h1 {
+        font-size: 18px;
+    }
+
+    .pie-articulo {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .seccion-calculadoras {
+        padding: 20px;
+    }
+
+    .calculadora {
+        padding: 20px;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 24px;
+    }
+
+    .calculadora h3 {
+        font-size: 18px;
+    }
+
+    .tabla-macros {
+        grid-template-columns: 1fr;
+    }
+
+    .valor-imc {
+        font-size: 36px;
+    }
+
+    .clasificacion-imc {
+        font-size: 18px;
+    }
+}
+
+/* Small Mobile - 400px */
+@media (max-width: 400px) {
+    .navegacion {
+        padding: 10px 15px;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 20px;
+    }
+
+    .boton-calcular,
+    .boton-limpiar {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
